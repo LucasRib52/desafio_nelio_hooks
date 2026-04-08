@@ -1,0 +1,17 @@
+.home-body {
+  margin-left: 41px;
+}
+
+.home-body h1 {
+  font-size: 48px;
+}
+
+.home-body p {
+  font-weight: 700;
+  font-size: 24px;
+  color: var(--color-font-quaternary);
+}
+
+.botao-iniciar {
+  padding-left: 41px;
+}

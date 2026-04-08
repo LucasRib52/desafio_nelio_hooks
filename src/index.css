@@ -1,0 +1,46 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap");
+
+:root {
+  --color-bg-primary: #1890ff;
+  --color-bg-secundary: #e6f7ff;
+
+  --color-font-primary: #000;
+  --color-font-secundary: #1890ff;
+  --color-font-tertiary: #fff;
+  --color-font-quaternary: #737373;
+}
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Roboto";
+}
+
+.container {
+  width: 100%;
+  max-width: 960px;
+  margin: 0 auto;
+}
+.mb30 {
+  margin-bottom: 30px;
+}
+
+.mt30 {
+  margin-top: 30px;
+}
+
+.button-todos {
+  background-color: var(--color-bg-primary);
+  color: var(--color-font-tertiary);
+  width: 101px;
+  height: 40px;
+  border-radius: 4px;
+  border: none;
+  cursor: pointer;
+}
+
+.button-todos:hover {
+  background-color: blue;
+}
+

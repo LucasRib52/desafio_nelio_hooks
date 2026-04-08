@@ -1,0 +1,13 @@
+header {
+  background-color: var(--color-bg-primary);
+  height: 62px;
+  color: var(--color-font-tertiary);
+  display: flex;
+  align-items: center;
+  padding-left: 41px;
+}
+
+header h1 {
+  font-size: 24px;
+  font-weight: 500;
+}

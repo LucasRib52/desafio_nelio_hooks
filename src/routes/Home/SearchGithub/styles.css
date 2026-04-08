@@ -1,0 +1,70 @@
+.search-github-error {
+  font-size: 24px;
+  font-style: italic;
+  color: var(--color-font-primary);
+  margin-top: 24px;
+}
+
+.github-profile-card {
+  display: flex;
+  gap: 24px;
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.github-profile-card__avatar img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.github-profile-card__info {
+  flex: 1;
+}
+
+.github-profile-card__info h2 {
+  font-size: 20px;
+  color: var(--color-font-secundary);
+  margin-bottom: 12px;
+}
+
+.github-profile-card__info table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.github-profile-card__info td {
+  padding: 8px 12px;
+  border-bottom: 1px solid #e8e8e8;
+  font-size: 14px;
+}
+
+.github-profile-card__info td:first-child {
+  font-weight: 700;
+  white-space: nowrap;
+  width: 110px;
+}
+
+.github-profile-card__info a {
+  color: var(--color-font-secundary);
+  text-decoration: none;
+}
+
+.github-profile-card__info a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .github-profile-card {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .github-profile-card__avatar img {
+    width: 150px;
+    height: 150px;
+  }
+}

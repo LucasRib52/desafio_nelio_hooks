@@ -1,0 +1,32 @@
+.search-github-modal {
+  width: 100%;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  background: var(--color-bg-secundary);
+  border-radius: 8px;
+}
+
+.search-github-modal h1 {
+  font-size: 38px;
+  margin-bottom: 12px;
+}
+
+.search-github-modal input {
+  width: 298px;
+  height: 40px;
+  border: 1px solid #d9d9d9;
+  border-radius: 4px;
+  padding: 0 12px;
+  margin-bottom: 24px;
+  display: block;
+  font: inherit;
+  font-size: 1rem;
+}
+
+.search-github-modal input:focus-visible {
+  border-color: var(--color-bg-primary);
+  outline: 2px solid rgba(24, 144, 255, 0.35);
+  outline-offset: 0;
+}
